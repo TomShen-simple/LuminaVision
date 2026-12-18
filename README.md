@@ -1,27 +1,59 @@
-<p align="center"><img src="icon.png" width="92" alt="流光视界"></p>
+<p align="center"><img src="icon.png" width="88" alt="流光视界应用图标"></p>
 <h1 align="center">流光视界 · Lumina</h1>
-<p align="center">看直播，追新剧，也能在电视上打开自己的 Emby 片库。</p>
-<p align="center"><a href="https://github.com/TomShen-simple/LuminaVision/releases"><b>全部版本</b></a>　·　<a href="https://github.com/TomShen-simple/LuminaVision/issues">反馈问题</a></p>
+<p align="center">看电视、追剧、看自己存在 NAS 里的电影。</p>
+<p align="center">
+  <a href="https://github.com/TomShen-simple/LuminaVision/releases/latest/download/LuminaVision.apk"><strong>下载 Android 正式版</strong></a>　·　
+  <a href="https://github.com/TomShen-simple/LuminaVision/releases">历史版本</a>　·　
+  <a href="https://github.com/TomShen-simple/LuminaVision/issues">反馈问题</a>　·　
+  <a href="#捐赠支持">捐赠支持</a>
+</p>
 
-[下载流光视界 3.1.9 测试版 3 · Android APK · 54.3 MiB](https://github.com/TomShen-simple/LuminaVision/releases/download/v3.1.9-test.3/LuminaVision-3.1.9-test.3.apk)
+流光视界原来叫「流光直播」。除了看直播，你还可以搜电影、选集，或从首页左上角切换到家里的媒体服务器。
 
-## 第一次打开
+如果你已经装过流光直播，直接覆盖安装就好。**不用先卸载**，原来的订阅、片库和播放记录都能保留。
 
-想看电视，进「直播」选频道。手里有自己的 M3U 播放列表，也可以在设置里添加。播放时右滑看节目单，电视上用遥控器上下换台。
+## 在哪儿看
 
-想找电影或追剧，进「影视」按片名搜索。想看家里 NAS 上的收藏，进「设置 → 媒体服务器」添加 Emby、SMB、WebDAV 或 FTP，再从首页左上角切换片库。
+**直播**　打开频道，向右滑就能看节目单。在电视上用遥控器上下换台。手里有自己的 M3U 地址或播放列表，也可以在设置里添加。
 
-在大屏上，试试首页的「沉浸模式」。影视、直播和自己的片库都在顶部，选好影片就能直接播放。
+**影视**　按片名搜索，或者从海报墙里挑一部。进详情页可以选来源、选集。上次没看完的，从「继续观看」接着播。
 
-## 下载与更新
+**私人片库**　在「设置 → 媒体服务器」添加 Emby，也可以通过 SMB、WebDAV 或 FTP 连接自己的文件服务器。连接后，从首页左上角选择片库。
 
-- 支持 Android 7.0 及以上的 ARM 手机、平板、电视和车机。请在停车后使用车载设备观看视频。
-- 打开 [版本列表](https://github.com/TomShen-simple/LuminaVision/releases)，在 Assets 里下载以 .apk 结尾的文件。标有 Pre-release 的是测试版。
-- 已经安装流光视界，可以在「设置 → 关于 → 版本更新」检查更新。覆盖安装前请确认版本号高于本机。
-- 播放无需注册流光账号。需要跨设备同步配置时再登录。
+**沉浸模式**　用遥控器时，可以从首页进入沉浸模式。影视、直播和片库排在顶部，切换时不用先退回首页。
+
+<details>
+<summary>看看沉浸模式的开场动画</summary>
+
+![流星沿着光环划过，点亮流光视界标志](intro.webp)
+
+</details>
+
+## 安装与更新
+
+支持 Android 7.0 及以上的 ARM 手机、平板、电视和车机。车机请在停车后使用。
+
+- **手机和平板**　点页面顶部的「下载 Android 正式版」，打开 APK 安装。
+- **电视和车机**　可先在电脑上下载 APK，通过 U 盘或设备自带的文件传输功能安装。
+- **已安装用户**　在「设置 → 关于 → 版本更新」检查新版。想尝鲜，可以在历史版本中找标有 Pre-release 的测试包。
+
+日常观看无需注册流光账号。需要跨设备同步配置时再登录。使用个人媒体服务器仍需相应的访问权限。
+
+## 捐赠支持
+
+如果流光视界让你和家里人看电视方便了一点，欢迎请我喝杯咖啡。谢谢你的支持。
+
+捐赠完全自愿，不解锁额外功能。也可以在应用的「设置 → 关于 → 捐赠支持」找到同一张收款码。
+
+<p align="center">
+  <a href="alipay.jpg"><img src="alipay.jpg" width="234" alt="支付宝捐赠收款码，收款方为狼牙土豆花"></a><br>
+  <sub>支付宝扫码 · 请核对收款方「狼牙土豆花」</sub>
+</p>
 
 ## 遇到问题
 
-在 [Issues](https://github.com/TomShen-simple/LuminaVision/issues) 里写上设备型号、Android 版本、流光版本和复现步骤。播放异常时，请说明是直播、影视还是个人片库，以及切换小窗后是否正常。别把账号、密码、订阅链接或带令牌的截图贴出来。
+欢迎在 [Issues](https://github.com/TomShen-simple/LuminaVision/issues) 留言。请带上设备型号、Android 版本、应用版本和复现步骤。如果是播放问题，请说明在哪个页面打开、有没有声音、小窗和全屏表现是否相同。
 
-这里发布安装包和更新记录，应用源码不公开。请只播放你有权访问的内容。外部服务的可用性取决于服务提供方和所在网络。
+提交前请遮住账号、密码、订阅地址和访问令牌。
+
+这里提供安装包、更新记录和问题反馈，应用源码不公开。请只播放你有权访问的内容。
