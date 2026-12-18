@@ -3,7 +3,7 @@
 <p align="center">看直播，追新剧，也能在电视上打开自己的 Emby 片库。</p>
 <p align="center"><a href="https://github.com/TomShen-simple/LuminaVision/releases"><b>全部版本</b></a>　·　<a href="https://github.com/TomShen-simple/LuminaVision/issues">反馈问题</a></p>
 
-[下载 3.1.9 测试版 2 · Android APK · 54.6 MiB](https://github.com/TomShen-simple/LuminaVision/releases/download/v3.1.9-test.2/LuminaTV-3.1.9-test.2.apk)
+[下载流光视界 3.1.9 测试版 3 · Android APK · 54.3 MiB](https://github.com/TomShen-simple/LuminaVision/releases/download/v3.1.9-test.3/LuminaVision-3.1.9-test.3.apk)
 
 ## 第一次打开
 
