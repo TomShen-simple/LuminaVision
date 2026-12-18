@@ -1,6 +1,6 @@
 <p align="center"><img src="icon.png" width="88" alt="流光视界应用图标"></p>
 <h1 align="center">流光视界 · Lumina</h1>
-<p align="center">看电视、追剧、看自己存在 NAS 里的电影。</p>
+<p align="center">看电视、追剧、看直播，你想看的都有。</p>
 <p align="center">
   <a href="https://github.com/TomShen-simple/LuminaVision/releases/latest/download/LuminaVision.apk"><strong>下载 Android 正式版</strong></a>　·　
   <a href="https://github.com/TomShen-simple/LuminaVision/releases">历史版本</a>　·　
