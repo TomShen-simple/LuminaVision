@@ -1,7 +1,9 @@
 <p align="center"><img src="icon.png" width="92" alt="流光直播"></p>
 <h1 align="center">流光直播 · LuminaTV</h1>
 <p align="center">在 Android 手机上看直播，在电视上接着看自己的片库。</p>
-<p align="center"><a href="https://github.com/TomShen-simple/LuminaTV-Downloads/releases"><b>下载 Android 安装包</b></a>　·　<a href="https://github.com/TomShen-simple/LuminaTV-Downloads/issues">反馈问题</a></p>
+<p align="center"><a href="https://github.com/TomShen-simple/LuminaTV-Downloads/releases"><b>全部版本</b></a>　·　<a href="https://github.com/TomShen-simple/LuminaTV-Downloads/issues">反馈问题</a></p>
+
+[下载 3.1.9 测试版 2 · Android APK · 54.6 MiB](https://github.com/TomShen-simple/LuminaTV-Downloads/releases/download/v3.1.9-test.2/LuminaTV-3.1.9-test.2.apk)
 
 ## 第一次打开
 
