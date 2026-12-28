@@ -2,7 +2,6 @@
 <h1 align="center">流光视界 · Lumina</h1>
 <p align="center">Android 播放器，手机、平板、电视、车机通用</p>
 
-<!-- 发布约定：每个 GitHub 正式版都以 LuminaVision.apk 上传签名通用包。发布后从下方固定链接下载并核对 SHA-256。 -->
 <p align="center">
   <a href="https://github.com/TomShen-simple/LuminaVision/releases/latest/download/LuminaVision.apk"><strong>下载 Android 正式版</strong></a>　·
   <a href="https://github.com/TomShen-simple/LuminaVision/releases/latest">更新说明</a>　·
